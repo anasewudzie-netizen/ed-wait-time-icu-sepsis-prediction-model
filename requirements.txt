@@ -1,0 +1,22 @@
+# Predictive Healthcare Intelligence Capstone - pinned dependencies
+# Install with: pip install -r requirements.txt
+#
+# These exact versions are what every notebook in this project was built and
+# tested with. Installing a different version of scikit-learn in particular
+# can trigger an InconsistentVersionWarning when loading the saved .joblib
+# model files - pinning here avoids that.
+
+pandas==3.0.2
+numpy==2.4.4
+scikit-learn==1.8.0
+xgboost==3.4.1
+shap==0.52.0
+matplotlib==3.10.8
+seaborn==0.13.2
+joblib==1.5.3
+streamlit==1.64.0
+
+# Notebook environment
+jupyter==1.1.1
+notebook==7.6.3
+nbconvert==7.17.1
